@@ -1,0 +1,22 @@
+# Android Studio & IntelliJ
+*.iml
+.gradle
+/local.properties
+.idea/
+/build
+/captures
+
+# Archivos de compilación y caché
+.externalNativeBuild
+.cxx
+*.keystore
+*.jks
+bin/
+gen/
+
+# Sistema Operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de entorno (SaaS / API Keys)
+.env
